@@ -1,0 +1,2041 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800"
+      rel="stylesheet"
+    />
+    <!-- Site Fav Icon -->
+    <link
+      rel="shortcut icon"
+      href="../assets/icons/favicon.svg"
+      type="image/x-icon"
+    />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta
+      name="description"
+      content="Browse StreamVibe movie and show collections, trending titles, new releases, and genre categories in one entertainment catalog."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Hendawiy" />
+    <meta name="theme-color" content="#141414" />
+    <link rel="canonical" href="../movies-&-shows/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="StreamVibe | Movies & Shows" />
+    <meta
+      property="og:description"
+      content="Explore StreamVibe genres, popular titles, trending content, and new releases across movies and shows."
+    />
+    <meta
+      property="og:image"
+      content="../assets/img/desktop/Avengers__End--Game.png"
+    />
+    <meta property="og:site_name" content="StreamVibe" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StreamVibe | Movies & Shows" />
+    <meta
+      name="twitter:description"
+      content="Explore StreamVibe genres, popular titles, trending content, and new releases across movies and shows."
+    />
+    <meta
+      name="twitter:image"
+      content="../assets/img/desktop/Avengers__End--Game.png"
+    />
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="../static/css/main.css" />
+    <title>StreamVibe | Movies & Shows</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "StreamVibe Movies and Shows",
+        "description": "A content catalog for browsing genres, popular titles, trending movies, trending shows, and new releases."
+      }
+    </script>
+  </head>
+  <body class="page page--catalog">
+    <header>
+      <nav class="navbar">
+        <ul class="navbar__logo">
+          <li>
+            <a href="../"
+              ><img
+                src="../assets/icons/Logo.svg"
+                alt="StreamVibe Logo"
+                class="logo-icon"
+            /></a>
+          </li>
+        </ul>
+
+        <ul class="navbar__links">
+          <li><a href="../" class="nav-link">Home</a></li>
+          <li>
+            <a href="../movies-&-shows/" class="nav-link nav-link--active"
+              >Movies & Shows</a
+            >
+          </li>
+          <li><a href="../support/" class="nav-link">Support</a></li>
+          <li><a href="../subscriptions/" class="nav-link">Subscriptions</a></li>
+        </ul>
+
+        <ul class="navbar__icons">
+          <li class="navbar__icon">
+            <button class="icon-button">
+              <img src="../assets/icons/Search.svg" alt="Search" />
+            </button>
+          </li>
+          <li class="navbar__icon">
+            <button class="icon-button">
+              <img src="../assets/icons/Notification.svg" alt="Notification" />
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <button
+        class="menu-icon"
+        id="menuBtn"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+      <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="menu-inner">
+          <div class="menu-label">Navigation</div>
+          <div class="menu-nav">
+            <a href="../" class="nav-link"
+              >Home
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+            <a href="../movies-&-shows/" class="nav-link nav-link--active"
+              >Movies &amp; Shows
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+            <a href="../support/" class="nav-link"
+              >Support
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+            <a href="../subscriptions/" class="nav-link"
+              >Subscriptions
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="menu-divider"></div>
+
+          <div class="menu-actions">
+            <a href="../movies-&-shows/#genres__movies"><img src="../assets/icons/Search.svg" alt="" /> Search</a>
+            <a href="../movies-&-shows/#new--releases__movies"
+              ><img src="../assets/icons/Notification.svg" alt="" />
+              Notifications</a
+            >
+          </div>
+
+          <div class="menu-footer">
+            <a href="../subscriptions/#pricing" class="btn btn__trial menu-cta">Start Free Trial</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero__movies">
+        <div class="hero__movies--slider">
+          <picture>
+            <source
+              srcset="../assets/img/mobile/Avengers__End--Game.png"
+              media="(max-width: 640px)"
+            />
+            <img
+              src="../assets/img/desktop/Avengers__End--Game.png"
+              alt="Avengers Endgame Poster"
+            />
+          </picture>
+          <div class="hero__text--info">
+            <h1 class="text-info--title">Avengers : Endgame</h1>
+
+            <p class="text-info--subtitle">
+              With the help of remaining allies, the Avengers must assemble once
+              more in order to undo Thanos's actions and undo the chaos to the
+              universe, no matter what consequences may be in store, and no
+              matter who they face... Avenge the fallen.
+            </p>
+
+            <div class="hero__actions">
+              <a href="../subscriptions/#pricing" class="btn btn__play">
+                <img
+                  class="btn-watch__icon"
+                  src="../assets/icons/Rectangle511.svg"
+                  alt="Play The Movie"
+                />Play Now
+              </a>
+              <div class="hero__actions--controllers">
+                <a href="../subscriptions/#pricing" class="icon__action" aria-label="Add this title to your watchlist">
+                  <img src="../assets/icons/Plus.svg" alt="" />
+                </a>
+                <a href="../movies-&-shows/kantara/#reviews" aria-label="Read viewer reviews">
+                  <img src="../assets/icons/Like.svg" alt="" />
+                </a>
+                <a href="../movies-&-shows/kantara/#movie-info" aria-label="View movie details">
+                  <img src="../assets/icons/Sound.svg" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="hero__navigation">
+            <button class="slider__arrow" aria-label="Previous">
+              <img
+                class="slider__arrow--left"
+                src="../assets/icons/ArrowLeft.svg"
+                alt="Previous"
+              />
+            </button>
+            <div class="slider__dots">
+              <span class="slider__dot slider__dot--active"></span>
+              <span class="slider__dot"></span>
+              <span class="slider__dot"></span>
+              <span class="slider__dot"></span>
+            </div>
+            <button class="slider__arrow" aria-label="Next">
+              <img
+                class="slider__arrow--right"
+                src="../assets/icons/ArrowRight.svg"
+                alt="Next"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="movies-and-shows__toggle">
+        <button
+          class="movies-and-shows__option movies-and-shows__option--active"
+        >
+          Movies
+        </button>
+        <button class="movies-and-shows__option">Shows</button>
+      </div>
+
+      <section class="categories movies__categories">
+        <div class="category-wrapper" id="genres__movies">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">Our Genres</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Action.png"
+                    alt="Action Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Action</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Action"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Adventure.png"
+                    alt="Adventure Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Adventure</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Adventure"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Comedy.png"
+                    alt="Comedy Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Comedy</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Comedy"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img src="../assets/img/desktop/Drama.png" alt="Drama Poster" />
+                </div>
+                <div class="category-card__footer">
+                  <span>Drama</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img src="../assets/icons/ArrowRight.svg" alt="Go to Drama" />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Horror.png"
+                    alt="Horror Poster 1"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Horror</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Horror"
+                    />
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="category-wrapper" id="popular__movies">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">
+                Popular Top 10 In Genres
+              </h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/action-popular.png"
+                    alt="Action Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Action</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Action"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/adventure-popular.png"
+                    alt="Adventure Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Adventure</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Adventure"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/comedy-popular.png"
+                    alt="Comedy Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Comedy</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Comedy"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/drama-popular.png"
+                    alt="Drama Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Drama</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img src="../assets/icons/ArrowRight.svg" alt="Go to Drama" />
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category-wrapper card-padding" id="trending__movies">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">Trending Now</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-one-trending.png"
+                    alt="Movie One Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    1h 30min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Eye.svg" alt="Watch Rate Icon" />
+                    2K
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-two-trending.png"
+                    alt="Movie Two Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    1h 57min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Eye.svg" alt="Watch Rate Icon" />
+                    1.5K
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-three-trending.png"
+                    alt="Movie Three Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    2h 10min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Eye.svg" alt="Watch Rate Icon" />
+                    1.8K
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-four-trending.png"
+                    alt="Movie Four Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    2h 20min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Eye.svg" alt="Watch Rate Icon" />
+                    3K
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-five-trending.png"
+                    alt="Movie Five Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    1h 42min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Eye.svg" alt="Watch Rate Icon" />
+                    5K
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category-wrapper card-padding" id="new--releases__movies">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">New Releases</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list" style="max-width: 100%">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    style="width: 100%"
+                    src="../assets/img/desktop/movie-one-release.png"
+                    alt="Movie One Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style release__date">
+                  <span class="release-date">Released at 14 April 2023</span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    style="width: 100%"
+                    src="../assets/img/desktop/movie-two-release.png"
+                    alt="Movie Two Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style release__date">
+                  <span class="release-date">Released at 22 April 2023</span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    style="width: 100%"
+                    src="../assets/img/desktop/movie-three-release.png"
+                    alt="Movie Three Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style release__date">
+                  <span class="release-date">Released at 13 April 2023</span>
+                </div>
+              </li>
+
+              <li class="category-card release__date">
+                <div class="category-card__images">
+                  <img
+                    style="width: 100%"
+                    src="../assets/img/desktop/movie-four-release.png"
+                    alt="Movie Four Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style release__date">
+                  <span class="release-date">Released at 19 April 2023</span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    style="width: 100%"
+                    src="../assets/img/desktop/movie-five-release.png"
+                    alt="Movie Five Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style release__date">
+                  <span class="release-date">Released at 11 April 2023</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category-wrapper card-padding">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">Must - Watch Movies</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <a href="../movies-&-shows/kantara/"
+                  ><div class="category-card__images">
+                    <img
+                      src="../assets/img/desktop/movie-one-must__watch.png"
+                      alt="Movie One Must Watch"
+                    />
+                  </div>
+                </a>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    1h 57min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M3.26944 16.2812L8.55951 14.301V0L5.44366 4.7114L0 6.21885L3.51796 10.6381L3.26944 16.2812Z"
+                          fill="var(--color-red-45)"
+                        />
+                        <path
+                          d="M11.6754 4.7114L8.55957 0V14.301L13.8496 16.2812L13.6011 10.6381L17.1191 6.21885L11.6754 4.7114Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">20K</div>
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-two-must__watch.png"
+                    alt="Movie Two Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    1h 30min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">20K</div>
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-three-must__watch.png"
+                    alt="Movie Three Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    1h 42min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M3.26944 16.2812L8.55951 14.301V0L5.44366 4.7114L0 6.21885L3.51796 10.6381L3.26944 16.2812Z"
+                          fill="var(--color-red-45)"
+                        />
+                        <path
+                          d="M11.6754 4.7114L8.55957 0V14.301L13.8496 16.2812L13.6011 10.6381L17.1191 6.21885L11.6754 4.7114Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">20K</div>
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/movie-four-must__watch.png"
+                    alt="Movie Four Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    2h 10min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">20K</div>
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories movies__categories shows-categories">
+        <div class="category-wrapper" id="genres__shows">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">Our Genres</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Action.png"
+                    alt="Action Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Action</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Action"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Adventure.png"
+                    alt="Adventure Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Adventure</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Adventure"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Comedy.png"
+                    alt="Comedy Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Comedy</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Comedy"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img src="../assets/img/desktop/Drama.png" alt="Drama Poster" />
+                </div>
+                <div class="category-card__footer">
+                  <span>Drama</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img src="../assets/icons/ArrowRight.svg" alt="Go to Drama" />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/Horror.png"
+                    alt="Horror Poster 1"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <span>Horror</span>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Horror"
+                    />
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="category-wrapper" id="popular__shows">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">
+                Popular Top 10 In Genres
+              </h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/action-popular-shows.png"
+                    alt="Action Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Action</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Action"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/adventure-popular.png"
+                    alt="Adventure Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Adventure</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Adventure"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/comedy-popular.png"
+                    alt="Comedy Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Comedy</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img
+                      src="../assets/icons/ArrowRight.svg"
+                      alt="Go to Comedy"
+                    />
+                  </a>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/drama-popular.png"
+                    alt="Drama Poster"
+                  />
+                </div>
+                <div class="category-card__footer">
+                  <div class="category-card__genre">
+                    <h4 class="category-card__rank">Top 10 In</h4>
+                    <span>Drama</span>
+                  </div>
+                  <a href="../movies-&-shows/kantara/" class="category-card__arrow">
+                    <img src="../assets/icons/ArrowRight.svg" alt="Go to Drama" />
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category-wrapper card-padding" id="trending__shows">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">Trending Shows Now</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-one-trending.png"
+                    alt="Show One Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    8h 20min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    4 Season
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-two-trending.png"
+                    alt="Show Two Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    12h 23min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    5 Season
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-three-trending.png"
+                    alt="Show Three Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    14h 30min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    3 Season
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-four-trending.png"
+                    alt="Show Four Trending"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    7h 40min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    2 Season
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category-wrapper card-padding" id="new--releases__shows">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">New Releases Shows</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list" style="max-width: 100%">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-one-release.png"
+                    alt="Show One Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    12h 23min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    5 Season
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-two-release.png"
+                    alt="Show Two Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    7h 40min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    2 Season
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-three-release.png"
+                    alt="Show Three Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    8h 20min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    4 Season
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card release__date">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-four-release.png"
+                    alt="Show Four Release"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    10h 30min
+                  </span>
+                  <span class="view-count">
+                    <img src="../assets/icons/Season.svg" alt="Watch Rate Icon" />
+                    3 Season
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category-wrapper card-padding">
+          <div class="categories__header">
+            <div class="categories__title">
+              <h4 class="categories__section-title">Must - Watch Shows</h4>
+            </div>
+            <div class="categories__slider--controls">
+              <button class="slider__arrow" aria-label="Previous">
+                <img
+                  class="slider__arrow--left"
+                  src="../assets/icons/ArrowLeft.svg"
+                  alt="Previous"
+                />
+              </button>
+              <div class="slider__dots">
+                <span class="slider__dot slider__dot--active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+              </div>
+              <button class="slider__arrow" aria-label="Next">
+                <img
+                  class="slider__arrow--right"
+                  src="../assets/icons/ArrowRight.svg"
+                  alt="Next"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="categories__slider">
+            <ul class="categories__list">
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-one-must__watch.png"
+                    alt="Show One Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    7h 40min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M3.26944 16.2812L8.55951 14.301V0L5.44366 4.7114L0 6.21885L3.51796 10.6381L3.26944 16.2812Z"
+                          fill="var(--color-red-45)"
+                        />
+                        <path
+                          d="M11.6754 4.7114L8.55957 0V14.301L13.8496 16.2812L13.6011 10.6381L17.1191 6.21885L11.6754 4.7114Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">12K</div>
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-two-must__watch.png"
+                    alt="Show Two Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    12h 23min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">28K</div>
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-three-must__watch.png"
+                    alt="Show Three Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    10h 30min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">2K</div>
+                  </span>
+                </div>
+              </li>
+
+              <li class="category-card">
+                <div class="category-card__images">
+                  <img
+                    src="../assets/img/desktop/show-four-must__watch.png"
+                    alt="Show Four Must Watch"
+                  />
+                </div>
+                <div class="category-card__footer sec-style">
+                  <span class="running-time">
+                    <img src="../assets/icons/Watch.svg" alt="Time Icon" />
+                    8h 20min
+                  </span>
+                  <span class="rate">
+                    <div class="rate-stars">
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M8.55957 0L11.6754 4.7114L17.1191 6.21885L13.6011 10.6381L13.8496 16.2812L8.55957 14.301L3.2695 16.2812L3.51802 10.6381L6.19888e-05 6.21885L5.44372 4.7114L8.55957 0Z"
+                          fill="var(--color-red-45)"
+                        />
+                      </svg>
+                      <svg
+                        width="18"
+                        height="17"
+                        viewBox="0 0 18 17"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M3.26944 16.2812L8.55951 14.301V0L5.44366 4.7114L0 6.21885L3.51796 10.6381L3.26944 16.2812Z"
+                          fill="var(--color-red-45)"
+                        />
+                        <path
+                          d="M11.6754 4.7114L8.55957 0V14.301L13.8496 16.2812L13.6011 10.6381L17.1191 6.21885L11.6754 4.7114Z"
+                          fill="var(--color-grey-60)"
+                        />
+                      </svg>
+                    </div>
+                    <div class="rate-count">32K</div>
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="trial">
+        <div class="trial__content">
+          <div class="trial__description">
+            <h2 class="trial__title">Start your free trial today!</h2>
+            <p class="trial__subtitle">
+              This is a clear and concise call to action that encourages users
+              to sign up for a free trial of StreamVibe.
+            </p>
+          </div>
+          <button class="btn btn__trial">Start a Free Trial</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer__content">
+        <div class="footer-columns">
+          <div class="footer-column">
+            <div class="h7">Home</div>
+            <ul>
+              <li><a href="../#categories">Categories</a></li>
+              <li><a href="../#devices">Devices</a></li>
+              <li><a href="../#pricing">Pricing</a></li>
+              <li><a href="../#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Movies</div>
+            <ul>
+              <li><a href="#genres__movies">Genres</a></li>
+              <li><a href="#trending__movies">Trending</a></li>
+              <li><a href="#new--releases__movies">New Release</a></li>
+              <li><a href="#popular__movies">Popular</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Shows</div>
+            <ul>
+              <li><a href="#genres__shows">Genres</a></li>
+              <li><a href="#trending__shows">Trending</a></li>
+              <li><a href="#new--releases__shows">New Release</a></li>
+              <li><a href="#popular__shows">Popular</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Support</div>
+            <ul>
+              <li><a href="../support/#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Subscription</div>
+            <ul>
+              <li><a href="../subscriptions/#pricing">Plans</a></li>
+              <li><a href="../subscriptions/#plans-comparison">Features</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Connect With Us</div>
+            <ul class="footer-social-links">
+              <li>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_282_3114)">
+                    <path
+                      d="M24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 17.9895 4.3882 22.954 10.125 23.8542V15.4687H7.07812V12H10.125V9.35625C10.125 6.34875 11.9166 4.6875 14.6576 4.6875C15.9701 4.6875 17.3438 4.92187 17.3438 4.92187V7.875H15.8306C14.34 7.875 13.875 8.80008 13.875 9.75V12H17.2031L16.6711 15.4687H13.875V23.8542C19.6118 22.954 24 17.9895 24 12Z"
+                      fill="currentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_282_3114">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </li>
+              <li>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M7.55016 21.7502C16.6045 21.7502 21.5583 14.2469 21.5583 7.74211C21.5583 7.53117 21.5536 7.31554 21.5442 7.1046C22.5079 6.40771 23.3395 5.5445 24 4.55554C23.1025 4.95484 22.1496 5.21563 21.1739 5.32898C22.2013 4.71315 22.9705 3.74572 23.3391 2.60601C22.3726 3.1788 21.3156 3.58286 20.2134 3.80085C19.4708 3.01181 18.489 2.48936 17.4197 2.3143C16.3504 2.13923 15.2532 2.32129 14.2977 2.83234C13.3423 3.34339 12.5818 4.15495 12.1338 5.14156C11.6859 6.12816 11.5754 7.23486 11.8195 8.29054C9.86249 8.19233 7.94794 7.68395 6.19998 6.79834C4.45203 5.91274 2.90969 4.66968 1.67297 3.14976C1.0444 4.23349 0.852057 5.51589 1.13503 6.73634C1.418 7.95678 2.15506 9.02369 3.19641 9.72023C2.41463 9.69541 1.64998 9.48492 0.965625 9.10617V9.1671C0.964925 10.3044 1.3581 11.4068 2.07831 12.287C2.79852 13.1672 3.80132 13.7708 4.91625 13.9952C4.19206 14.1934 3.43198 14.2222 2.69484 14.0796C3.00945 15.0577 3.62157 15.9131 4.44577 16.5266C5.26997 17.14 6.26512 17.4808 7.29234 17.5015C5.54842 18.8714 3.39417 19.6144 1.17656 19.6109C0.783287 19.6103 0.390399 19.5861 0 19.5387C2.25286 20.984 4.87353 21.7516 7.55016 21.7502Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </li>
+              <li>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_282_3120)">
+                    <path
+                      d="M22.2234 0H1.77187C0.792187 0 0 0.773438 0 1.72969V22.2656C0 23.2219 0.792187 24 1.77187 24H22.2234C23.2031 24 24 23.2219 24 22.2703V1.72969C24 0.773438 23.2031 0 22.2234 0ZM7.12031 20.4516H3.55781V8.99531H7.12031V20.4516ZM5.33906 7.43438C4.19531 7.43438 3.27188 6.51094 3.27188 5.37187C3.27188 4.23281 4.19531 3.30937 5.33906 3.30937C6.47813 3.30937 7.40156 4.23281 7.40156 5.37187C7.40156 6.50625 6.47813 7.43438 5.33906 7.43438ZM20.4516 20.4516H16.8937V14.8828C16.8937 13.5562 16.8703 11.8453 15.0422 11.8453C13.1906 11.8453 12.9094 13.2937 12.9094 14.7891V20.4516H9.35625V8.99531H12.7687V10.5609H12.8156C13.2891 9.66094 14.4516 8.70938 16.1813 8.70938C19.7859 8.70938 20.4516 11.0813 20.4516 14.1656V20.4516Z"
+                      fill="currentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_282_3120">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__line"></div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 streamvibe, All Rights Reserved</p>
+          <ul>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Main JavaScript File -->
+    <script src="../static/js/script.js"></script>
+  </body>
+</html>

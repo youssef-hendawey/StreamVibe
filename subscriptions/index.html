@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800"
+      rel="stylesheet"
+    />
+    <!-- Site Fav Icon -->
+    <link
+      rel="shortcut icon"
+      href="../assets/icons/favicon.svg"
+      type="image/x-icon"
+    />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta
+      name="description"
+      content="Compare StreamVibe subscription plans, pricing, and plan features to choose the streaming package that fits your viewing needs."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Hendawiy" />
+    <meta name="theme-color" content="#141414" />
+    <link rel="canonical" href="../subscriptions/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="StreamVibe | Subscription Plans" />
+    <meta
+      property="og:description"
+      content="Explore StreamVibe pricing plans, compare benefits, and find the right subscription for your entertainment preferences."
+    />
+    <meta property="og:image" content="../assets/img/desktop/Trial Background.png" />
+    <meta property="og:site_name" content="StreamVibe" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StreamVibe | Subscription Plans" />
+    <meta
+      name="twitter:description"
+      content="Explore StreamVibe pricing plans, compare benefits, and find the right subscription for your entertainment preferences."
+    />
+    <meta
+      name="twitter:image"
+      content="../assets/img/desktop/Trial Background.png"
+    />
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="../static/css/main.css" />
+    <title>StreamVibe | Subscription Plans</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "OfferCatalog",
+        "name": "StreamVibe Subscription Plans",
+        "description": "Flexible monthly and yearly streaming subscription plans.",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Basic Plan",
+            "price": "9.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Standard Plan",
+            "price": "12.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Premium Plan",
+            "price": "14.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="page page--subscriptions">
+    <header>
+      <nav class="navbar">
+        <ul class="navbar__logo">
+          <li>
+            <a href="../"
+              ><img
+                src="../assets/icons/Logo.svg"
+                alt="StreamVibe Logo"
+                class="logo-icon"
+            /></a>
+          </li>
+        </ul>
+
+        <ul class="navbar__links">
+          <li><a href="../" class="nav-link">Home</a></li>
+          <li><a href="../movies-&-shows/" class="nav-link">Movies & Shows</a></li>
+          <li>
+            <a href="../support/" class="nav-link">Support</a>
+          </li>
+          <li>
+            <a href="../subscriptions/" class="nav-link nav-link--active"
+              >Subscriptions</a
+            >
+          </li>
+        </ul>
+
+        <ul class="navbar__icons">
+          <li class="navbar__icon">
+            <button class="icon-button">
+              <img src="../assets/icons/Search.svg" alt="Search" />
+            </button>
+          </li>
+          <li class="navbar__icon">
+            <button class="icon-button">
+              <img src="../assets/icons/Notification.svg" alt="Notification" />
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <button
+        class="menu-icon"
+        id="menuBtn"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+      <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="menu-inner">
+          <div class="menu-label">Navigation</div>
+          <div class="menu-nav">
+            <a href="../" class="nav-link"
+              >Home
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+            <a href="../movies-&-shows/" class="nav-link"
+              >Movies &amp; Shows
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+            <a href="../support/" class="nav-link"
+              >Support
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+            <a href="../subscriptions/" class="nav-link nav-link--active"
+              >Subscriptions
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="menu-divider"></div>
+
+          <div class="menu-actions">
+            <a href="../movies-&-shows/#genres__movies"><img src="../assets/icons/Search.svg" alt="" /> Search</a>
+            <a href="../movies-&-shows/#new--releases__movies"
+              ><img src="../assets/icons/Notification.svg" alt="" />
+              Notifications</a
+            >
+          </div>
+
+          <div class="menu-footer">
+            <a href="../subscriptions/#pricing" class="btn btn__trial menu-cta">Start Free Trial</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="subscription-plans subscription-page" id="pricing">
+        <div class="subscription-plans__header">
+          <div class="subscription-plans__description">
+            <h4 class="subscription-plans__title">
+              Choose the plan that’s right for you
+            </h4>
+            <p class="subscription-plans__subtitle">
+              Join StreamVibe and select from our flexible subscription options
+              tailored to suit your viewing preferences. Get ready for non-stop
+              entertainment!
+            </p>
+          </div>
+          <div class="billing-toggle">
+            <button class="billing-option billing-option--active">
+              Monthly
+            </button>
+            <button class="billing-option">Yearly</button>
+          </div>
+        </div>
+        <div class="plans">
+          <div class="plan basic-plan">
+            <div class="plans__description">
+              <h5 class="plan__name">Basic Plan</h5>
+              <p class="plan__title">
+                Enjoy an extensive library of movies and shows, featuring a
+                range of content, including recently released titles.
+              </p>
+              <div class="plan__price">
+                <h3 class="price">$9.99</h3>
+                <span class="period-label">/month</span>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-primary">Start Free Trial</button>
+              <button class="btn btn-plan">Choose Plan</button>
+            </div>
+          </div>
+
+          <div class="plan standard-plan">
+            <div class="plans__description">
+              <h5 class="plan__name">Standard Plan</h5>
+              <p class="plan__title">
+                Access to a wider selection of movies and shows, including most
+                new releases and exclusive content.
+              </p>
+              <div class="plan__price">
+                <h3 class="price">$12.99</h3>
+                <span class="period-label">/month</span>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-primary">Start Free Trial</button>
+              <button class="btn btn-plan">Choose Plan</button>
+            </div>
+          </div>
+
+          <div class="plan premium-plan">
+            <div class="plans__description">
+              <h5 class="plan__name">Premium Plan</h5>
+              <p class="plan__title">
+                Access to a widest selection of movies and shows, including all
+                new releases and Offline Viewing.
+              </p>
+              <div class="plan__price">
+                <h3 class="price">$14.99</h3>
+                <span class="period-label">/month</span>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-primary">Start Free Trial</button>
+              <button class="btn btn-plan">Choose Plan</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="plans-comparison" id="plans-comparison">
+        <div class="subscription-plans__header">
+          <div class="subscription-plans__description">
+            <h4 class="subscription-plans__title">
+              Compare our plans and find the right one for you
+            </h4>
+            <p class="subscription-plans__subtitle">
+              StreamVibe offers three different plans to fit your needs: Basic,
+              Standard, and Premium. Compare the features of each plan and
+              choose the one that's right for you.
+            </p>
+          </div>
+        </div>
+        <div class="pricing-table">
+          <div class="table-header">
+            <div>Features</div>
+            <div>Basic</div>
+            <div class="popular">
+              Standard
+              <span class="badge">Popular</span>
+            </div>
+            <div>Premium</div>
+          </div>
+
+          <div class="table-row">
+            <div>Price</div>
+            <div>$9.99/Month</div>
+            <div>$12.99/Month</div>
+            <div>$14.99/Month</div>
+          </div>
+
+          <div class="table-row">
+            <div>Content</div>
+            <div>
+              Access to a wide selection of movies and shows, including some new
+              releases.
+            </div>
+            <div>
+              Access to a wider selection of movies and shows, including most
+              new releases and exclusive content
+            </div>
+            <div>
+              Access to a widest selection of movies and shows, including all
+              new releases and Offline Viewing
+            </div>
+          </div>
+
+          <div class="table-row">
+            <div>Devices</div>
+            <div>Watch on one device simultaneously</div>
+            <div>Watch on Two device simultaneously</div>
+            <div>Watch on Four device simultaneously</div>
+          </div>
+
+          <div class="table-row">
+            <div>Free Trial</div>
+            <div>7 Days</div>
+            <div>7 Days</div>
+            <div>7 Days</div>
+          </div>
+
+          <div class="table-row">
+            <div>Cancel Anytime</div>
+            <div>Yes</div>
+            <div>Yes</div>
+            <div>Yes</div>
+          </div>
+
+          <div class="table-row">
+            <div>HDR</div>
+            <div>No</div>
+            <div>Yes</div>
+            <div>Yes</div>
+          </div>
+
+          <div class="table-row">
+            <div>Dolby Atmos</div>
+            <div>No</div>
+            <div>Yes</div>
+            <div>Yes</div>
+          </div>
+
+          <div class="table-row">
+            <div>Ad - Free</div>
+            <div>No</div>
+            <div>Yes</div>
+            <div>Yes</div>
+          </div>
+
+          <div class="table-row">
+            <div>Offline Viewing</div>
+            <div>No</div>
+            <div>Yes, for select titles.</div>
+            <div>Yes, for all titles.</div>
+          </div>
+
+          <div class="table-row">
+            <div>Family Sharing</div>
+            <div>No</div>
+            <div>Yes, up to 5 family members.</div>
+            <div>Yes, up to 6 family members.</div>
+          </div>
+        </div>
+      </section>
+      <section class="trial">
+        <div class="trial__content">
+          <div class="trial__description">
+            <h2 class="trial__title">Start your free trial today!</h2>
+            <p class="trial__subtitle">
+              This is a clear and concise call to action that encourages users
+              to sign up for a free trial of StreamVibe.
+            </p>
+          </div>
+          <button class="btn btn__trial">Start a Free Trial</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer__content">
+        <div class="footer-columns">
+          <div class="footer-column">
+            <div class="h7">Home</div>
+            <ul>
+              <li><a href="../#categories">Categories</a></li>
+              <li><a href="../#devices">Devices</a></li>
+              <li><a href="../#pricing">Pricing</a></li>
+              <li><a href="../#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Movies</div>
+            <ul>
+              <li><a href="../movies-&-shows/#genres__movies">Genres</a></li>
+              <li><a href="../movies-&-shows/#trending__movies">Trending</a></li>
+              <li>
+                <a href="../movies-&-shows/#new--releases__movies">New Release</a>
+              </li>
+              <li><a href="../movies-&-shows/#popular__movies">Popular</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Shows</div>
+            <ul>
+              <li><a href="../movies-&-shows/#genres__shows">Genres</a></li>
+              <li><a href="../movies-&-shows/#trending__shows">Trending</a></li>
+              <li>
+                <a href="../movies-&-shows/#new--releases__shows">New Release</a>
+              </li>
+              <li><a href="../movies-&-shows/#popular__shows">Popular</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Support</div>
+            <ul>
+              <li><a href="../support/#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Subscription</div>
+            <ul>
+              <li><a href="#pricing">Plans</a></li>
+              <li><a href="#plans-comparison">Features</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <div class="h7">Connect With Us</div>
+            <ul class="footer-social-links">
+              <li>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_282_3114)">
+                    <path
+                      d="M24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 17.9895 4.3882 22.954 10.125 23.8542V15.4687H7.07812V12H10.125V9.35625C10.125 6.34875 11.9166 4.6875 14.6576 4.6875C15.9701 4.6875 17.3438 4.92187 17.3438 4.92187V7.875H15.8306C14.34 7.875 13.875 8.80008 13.875 9.75V12H17.2031L16.6711 15.4687H13.875V23.8542C19.6118 22.954 24 17.9895 24 12Z"
+                      fill="currentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_282_3114">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </li>
+              <li>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M7.55016 21.7502C16.6045 21.7502 21.5583 14.2469 21.5583 7.74211C21.5583 7.53117 21.5536 7.31554 21.5442 7.1046C22.5079 6.40771 23.3395 5.5445 24 4.55554C23.1025 4.95484 22.1496 5.21563 21.1739 5.32898C22.2013 4.71315 22.9705 3.74572 23.3391 2.60601C22.3726 3.1788 21.3156 3.58286 20.2134 3.80085C19.4708 3.01181 18.489 2.48936 17.4197 2.3143C16.3504 2.13923 15.2532 2.32129 14.2977 2.83234C13.3423 3.34339 12.5818 4.15495 12.1338 5.14156C11.6859 6.12816 11.5754 7.23486 11.8195 8.29054C9.86249 8.19233 7.94794 7.68395 6.19998 6.79834C4.45203 5.91274 2.90969 4.66968 1.67297 3.14976C1.0444 4.23349 0.852057 5.51589 1.13503 6.73634C1.418 7.95678 2.15506 9.02369 3.19641 9.72023C2.41463 9.69541 1.64998 9.48492 0.965625 9.10617V9.1671C0.964925 10.3044 1.3581 11.4068 2.07831 12.287C2.79852 13.1672 3.80132 13.7708 4.91625 13.9952C4.19206 14.1934 3.43198 14.2222 2.69484 14.0796C3.00945 15.0577 3.62157 15.9131 4.44577 16.5266C5.26997 17.14 6.26512 17.4808 7.29234 17.5015C5.54842 18.8714 3.39417 19.6144 1.17656 19.6109C0.783287 19.6103 0.390399 19.5861 0 19.5387C2.25286 20.984 4.87353 21.7516 7.55016 21.7502Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </li>
+              <li>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_282_3120)">
+                    <path
+                      d="M22.2234 0H1.77187C0.792187 0 0 0.773438 0 1.72969V22.2656C0 23.2219 0.792187 24 1.77187 24H22.2234C23.2031 24 24 23.2219 24 22.2703V1.72969C24 0.773438 23.2031 0 22.2234 0ZM7.12031 20.4516H3.55781V8.99531H7.12031V20.4516ZM5.33906 7.43438C4.19531 7.43438 3.27188 6.51094 3.27188 5.37187C3.27188 4.23281 4.19531 3.30937 5.33906 3.30937C6.47813 3.30937 7.40156 4.23281 7.40156 5.37187C7.40156 6.50625 6.47813 7.43438 5.33906 7.43438ZM20.4516 20.4516H16.8937V14.8828C16.8937 13.5562 16.8703 11.8453 15.0422 11.8453C13.1906 11.8453 12.9094 13.2937 12.9094 14.7891V20.4516H9.35625V8.99531H12.7687V10.5609H12.8156C13.2891 9.66094 14.4516 8.70938 16.1813 8.70938C19.7859 8.70938 20.4516 11.0813 20.4516 14.1656V20.4516Z"
+                      fill="currentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_282_3120">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__line"></div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 streamvibe, All Rights Reserved</p>
+          <ul>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Main JavaScript File -->
+    <script src="../static/js/script.js"></script>
+  </body>
+</html>
